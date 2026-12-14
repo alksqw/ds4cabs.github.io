@@ -1204,6 +1204,20 @@
     "active": true
   },
   {
+    "name": "Malina Qin",
+    "role": "2026 Winter Intern",
+    "type": "mentee",
+    "year": 2026,
+    "major": "Data analytics",
+    "affiliation": "University of Sydney",
+    "github": "https://github.com/MalinaChum",
+    "linkedin": "https://www.linkedin.com/in/malina-qin-a7091123b/",
+    "headshot": "assets/img/people/malina-qin.jpg",
+    "profile": "people/malina-qin.html",
+    "id": "malina-qin-2026",
+    "active": true
+  },
+  {
     "name": "Minji Kim",
     "role": "Intern",
     "type": "mentee",
