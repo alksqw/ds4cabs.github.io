@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:49:28.194Z",
+  "generated": "2026-12-19T11:07:36.655Z",
   "sets": {
     "all|7": [
       {
@@ -77,8 +77,8 @@
         "html_url": "https://github.com/jameshyojaelee/pStash",
         "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
         "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
+        "stargazers_count": 61,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "crispr",
@@ -91,8 +91,8 @@
         "html_url": "https://github.com/dahuuhad/pharmacy-threshold-lab",
         "description": "pharmacy-threshold-lab. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
         "language": "Kotlin",
-        "stargazers_count": 50,
-        "forks_count": 50,
+        "stargazers_count": 58,
+        "forks_count": 56,
         "topics": [
           "biometrics",
           "computer-vision",
@@ -105,8 +105,8 @@
         "html_url": "https://github.com/rtgdgh/pharmacy-enrol-desk",
         "description": "pharmacy-enrol-desk — guided enrolment for customers. Counter staff confirm the person collecting a controlled prescription matches the one on file. Match the legal requirement first. In many places a face match supports a pharmacist's check and does not replace it. FaceOnLive face recognition and liveness across platforms for identity verification",
         "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 49,
+        "stargazers_count": 53,
+        "forks_count": 55,
         "topics": [
           "biometrics",
           "computer-vision",
@@ -119,8 +119,8 @@
         "html_url": "https://github.com/plytst/pharmacy-offline-log",
         "description": "pharmacy-offline-log — offline queue and sync for customers. Works with no signal at the pickup counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
         "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 48,
+        "stargazers_count": 53,
+        "forks_count": 55,
         "topics": [
           "biometrics",
           "computer-vision",
@@ -133,8 +133,8 @@
         "html_url": "https://github.com/jameshyojaelee/FlowCyto",
         "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
         "language": "TypeScript",
-        "stargazers_count": 30,
-        "forks_count": 2,
+        "stargazers_count": 39,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "fcs",
@@ -157,6 +157,15 @@
         ]
       },
       {
+        "full_name": "blackghost030222/scientific-agent-skills",
+        "html_url": "https://github.com/blackghost030222/scientific-agent-skills",
+        "description": "Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics.",
+        "language": null,
+        "stargazers_count": 16,
+        "forks_count": 0,
+        "topics": []
+      },
+      {
         "full_name": "SpeedAI-Lab/Codar-Bio-Bench",
         "html_url": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
         "description": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
@@ -169,15 +178,6 @@
           "benchmark",
           "bioinformatics"
         ]
-      },
-      {
-        "full_name": "blackghost030222/scientific-agent-skills",
-        "html_url": "https://github.com/blackghost030222/scientific-agent-skills",
-        "description": "Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics.",
-        "language": null,
-        "stargazers_count": 15,
-        "forks_count": 0,
-        "topics": []
       },
       {
         "full_name": "Helkooo-del/BioFigWink",
@@ -198,7 +198,7 @@
         "html_url": "https://github.com/karel-brinda/gxz",
         "description": "XZ for genomic data: on bacteria ~290× faster than xz -9, ~10× faster than AGC, and ~1.3× faster than MBGC2. Supports also masked superstrings and is easily extensible to custom genomic data. Outputs standard .xz archives.",
         "language": "Rust",
-        "stargazers_count": 5,
+        "stargazers_count": 6,
         "forks_count": 1,
         "topics": []
       },
@@ -471,7 +471,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -499,13 +499,55 @@
         "html_url": "https://github.com/jameshyojaelee/pStash",
         "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
         "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
+        "stargazers_count": 61,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "crispr",
           "mcp",
           "molecular-biology"
+        ]
+      },
+      {
+        "full_name": "dahuuhad/pharmacy-threshold-lab",
+        "html_url": "https://github.com/dahuuhad/pharmacy-threshold-lab",
+        "description": "pharmacy-threshold-lab. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 58,
+        "forks_count": 56,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
+        ]
+      },
+      {
+        "full_name": "rtgdgh/pharmacy-enrol-desk",
+        "html_url": "https://github.com/rtgdgh/pharmacy-enrol-desk",
+        "description": "pharmacy-enrol-desk — guided enrolment for customers. Counter staff confirm the person collecting a controlled prescription matches the one on file. Match the legal requirement first. In many places a face match supports a pharmacist's check and does not replace it. FaceOnLive face recognition and liveness across platforms for identity verification",
+        "language": "Kotlin",
+        "stargazers_count": 53,
+        "forks_count": 55,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
+        ]
+      },
+      {
+        "full_name": "plytst/pharmacy-offline-log",
+        "html_url": "https://github.com/plytst/pharmacy-offline-log",
+        "description": "pharmacy-offline-log — offline queue and sync for customers. Works with no signal at the pickup counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 53,
+        "forks_count": 55,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
         ]
       },
       {
@@ -551,48 +593,6 @@
         ]
       },
       {
-        "full_name": "dahuuhad/pharmacy-threshold-lab",
-        "html_url": "https://github.com/dahuuhad/pharmacy-threshold-lab",
-        "description": "pharmacy-threshold-lab. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 50,
-        "forks_count": 50,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
-        ]
-      },
-      {
-        "full_name": "rtgdgh/pharmacy-enrol-desk",
-        "html_url": "https://github.com/rtgdgh/pharmacy-enrol-desk",
-        "description": "pharmacy-enrol-desk — guided enrolment for customers. Counter staff confirm the person collecting a controlled prescription matches the one on file. Match the legal requirement first. In many places a face match supports a pharmacist's check and does not replace it. FaceOnLive face recognition and liveness across platforms for identity verification",
-        "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 49,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
-        ]
-      },
-      {
-        "full_name": "plytst/pharmacy-offline-log",
-        "html_url": "https://github.com/plytst/pharmacy-offline-log",
-        "description": "pharmacy-offline-log — offline queue and sync for customers. Works with no signal at the pickup counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 48,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
-        ]
-      },
-      {
         "full_name": "ravishar313/samx",
         "html_url": "https://github.com/ravishar313/samx",
         "description": "A fast, single-binary, drop-in replacement for samtools 1.25 in Rust — native on Windows, macOS, and Linux",
@@ -607,6 +607,20 @@
         ]
       },
       {
+        "full_name": "jameshyojaelee/FlowCyto",
+        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
+        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
+        "language": "TypeScript",
+        "stargazers_count": 39,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "fcs",
+          "flow-cytometry",
+          "flowjo"
+        ]
+      },
+      {
         "full_name": "SEEK-Bio/DogmaBench",
         "html_url": "https://github.com/SEEK-Bio/DogmaBench",
         "description": "Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
@@ -618,20 +632,6 @@
           "ai4science",
           "benchmark",
           "bioinformatics"
-        ]
-      },
-      {
-        "full_name": "jameshyojaelee/FlowCyto",
-        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
-        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
-        "language": "TypeScript",
-        "stargazers_count": 30,
-        "forks_count": 2,
-        "topics": [
-          "bioinformatics",
-          "fcs",
-          "flow-cytometry",
-          "flowjo"
         ]
       },
       {
@@ -686,6 +686,15 @@
         ]
       },
       {
+        "full_name": "blackghost030222/scientific-agent-skills",
+        "html_url": "https://github.com/blackghost030222/scientific-agent-skills",
+        "description": "Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics.",
+        "language": null,
+        "stargazers_count": 16,
+        "forks_count": 0,
+        "topics": []
+      },
+      {
         "full_name": "Dr-Logvinovich/klein-v4-dna-archive-and-forensics",
         "html_url": "https://github.com/Dr-Logvinovich/klein-v4-dna-archive-and-forensics",
         "description": "Zero-RNG (p = 0) Klein V4 Codon-Torus Suite (56/56 exact proofs): Self-Clocking Error-Correcting DNA Archives (v3.4.1, 20,400 TCGA SNVs) & 25-Genome SARS-CoV-2 Forensic Origin Audit (v1.3.1) - Logvinovich & Perez",
@@ -709,15 +718,6 @@
           "benchmark",
           "bioinformatics"
         ]
-      },
-      {
-        "full_name": "blackghost030222/scientific-agent-skills",
-        "html_url": "https://github.com/blackghost030222/scientific-agent-skills",
-        "description": "Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics.",
-        "language": null,
-        "stargazers_count": 15,
-        "forks_count": 0,
-        "topics": []
       },
       {
         "full_name": "wen-chen/GCEN2",
@@ -966,7 +966,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -1022,13 +1022,27 @@
         "html_url": "https://github.com/Paivel/reactio-draw",
         "description": "Free open-source chemical structure editor: draw molecules and reactions, fill in reagent tables. Opens and saves ChemDraw files (CDX, CDXML) and works with Word. Runs in the browser and offline on Windows, Mac and Linux.",
         "language": "HTML",
-        "stargazers_count": 63,
+        "stargazers_count": 64,
         "forks_count": 8,
         "topics": [
           "cdx",
           "cdxml",
           "chemdraw",
           "chemical-structures"
+        ]
+      },
+      {
+        "full_name": "jameshyojaelee/pStash",
+        "html_url": "https://github.com/jameshyojaelee/pStash",
+        "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
+        "language": "TypeScript",
+        "stargazers_count": 61,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "crispr",
+          "mcp",
+          "molecular-biology"
         ]
       },
       {
@@ -1046,6 +1060,20 @@
         ]
       },
       {
+        "full_name": "dahuuhad/pharmacy-threshold-lab",
+        "html_url": "https://github.com/dahuuhad/pharmacy-threshold-lab",
+        "description": "pharmacy-threshold-lab. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 58,
+        "forks_count": 56,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
+        ]
+      },
+      {
         "full_name": "mehek-builds/Entry-Level-Computational-Biology-Bioinformatics-Jobs",
         "html_url": "https://github.com/mehek-builds/Entry-Level-Computational-Biology-Bioinformatics-Jobs",
         "description": "Title-screened computational biology, bioinformatics, biostatistics and biotech data science leads for early-career searches. Dated employer-board snapshots maintained by Litos.",
@@ -1060,17 +1088,31 @@
         ]
       },
       {
-        "full_name": "jameshyojaelee/pStash",
-        "html_url": "https://github.com/jameshyojaelee/pStash",
-        "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
-        "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
+        "full_name": "rtgdgh/pharmacy-enrol-desk",
+        "html_url": "https://github.com/rtgdgh/pharmacy-enrol-desk",
+        "description": "pharmacy-enrol-desk — guided enrolment for customers. Counter staff confirm the person collecting a controlled prescription matches the one on file. Match the legal requirement first. In many places a face match supports a pharmacist's check and does not replace it. FaceOnLive face recognition and liveness across platforms for identity verification",
+        "language": "Kotlin",
+        "stargazers_count": 53,
+        "forks_count": 55,
         "topics": [
-          "bioinformatics",
-          "crispr",
-          "mcp",
-          "molecular-biology"
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
+        ]
+      },
+      {
+        "full_name": "plytst/pharmacy-offline-log",
+        "html_url": "https://github.com/plytst/pharmacy-offline-log",
+        "description": "pharmacy-offline-log — offline queue and sync for customers. Works with no signal at the pickup counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 53,
+        "forks_count": 55,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition"
         ]
       },
       {
@@ -1130,20 +1172,6 @@
         ]
       },
       {
-        "full_name": "dahuuhad/pharmacy-threshold-lab",
-        "html_url": "https://github.com/dahuuhad/pharmacy-threshold-lab",
-        "description": "pharmacy-threshold-lab. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 50,
-        "forks_count": 50,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
-        ]
-      },
-      {
         "full_name": "maccman/awesome-health-stack",
         "html_url": "https://github.com/maccman/awesome-health-stack",
         "description": "Places I've found to get health data without going through a doctor first.",
@@ -1155,34 +1183,6 @@
           "awesome-list",
           "biomarkers",
           "blood-test"
-        ]
-      },
-      {
-        "full_name": "rtgdgh/pharmacy-enrol-desk",
-        "html_url": "https://github.com/rtgdgh/pharmacy-enrol-desk",
-        "description": "pharmacy-enrol-desk — guided enrolment for customers. Counter staff confirm the person collecting a controlled prescription matches the one on file. Match the legal requirement first. In many places a face match supports a pharmacist's check and does not replace it. FaceOnLive face recognition and liveness across platforms for identity verification",
-        "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 49,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
-        ]
-      },
-      {
-        "full_name": "plytst/pharmacy-offline-log",
-        "html_url": "https://github.com/plytst/pharmacy-offline-log",
-        "description": "pharmacy-offline-log — offline queue and sync for customers. Works with no signal at the pickup counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 47,
-        "forks_count": 48,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition"
         ]
       },
       {
@@ -1206,7 +1206,7 @@
         "html_url": "https://github.com/synthetic-sciences/openscience",
         "description": "The open-source AI workbench for scientific research",
         "language": "TypeScript",
-        "stargazers_count": 4494,
+        "stargazers_count": 4493,
         "forks_count": 565,
         "topics": [
           "agent",
@@ -1220,7 +1220,7 @@
         "html_url": "https://github.com/aipoch/medical-research-skills",
         "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
         "language": "Python",
-        "stargazers_count": 2156,
+        "stargazers_count": 2158,
         "forks_count": 217,
         "topics": [
           "ai",
@@ -1234,7 +1234,7 @@
         "html_url": "https://github.com/K-Dense-AI/k-dense-byok",
         "description": "An AI co-scientist running on your desktop. Claude Science but better.",
         "language": "TypeScript",
-        "stargazers_count": 1545,
+        "stargazers_count": 1547,
         "forks_count": 207,
         "topics": [
           "agentic-ai",
@@ -1488,7 +1488,7 @@
         "html_url": "https://github.com/Dsadd4/AgentFigureGallery",
         "description": "Drop-in scientific plotting skill for Claude Code, Codex, Cursor, and other coding agents.",
         "language": "Python",
-        "stargazers_count": 207,
+        "stargazers_count": 213,
         "forks_count": 11,
         "topics": [
           "agent-skill",
@@ -1597,8 +1597,8 @@
         "html_url": "https://github.com/jameshyojaelee/pStash",
         "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
         "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
+        "stargazers_count": 61,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "crispr",
@@ -1611,8 +1611,8 @@
         "html_url": "https://github.com/jameshyojaelee/FlowCyto",
         "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
         "language": "TypeScript",
-        "stargazers_count": 30,
-        "forks_count": 2,
+        "stargazers_count": 39,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "fcs",
@@ -1733,20 +1733,6 @@
         ]
       },
       {
-        "full_name": "williamrowell/wdl-waddle",
-        "html_url": "https://github.com/williamrowell/wdl-waddle",
-        "description": "Find, search, diff and trace the impact of changes in WDL workflows",
-        "language": "Rust",
-        "stargazers_count": 2,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "cli",
-          "impact-analysis",
-          "openwdl"
-        ]
-      },
-      {
         "full_name": "Reismehlsamen/klados",
         "html_url": "https://github.com/Reismehlsamen/klados",
         "description": "Desktop software for molecular cloning and sequence analysis",
@@ -1772,6 +1758,20 @@
           "genotyping",
           "nanopore-sequencing",
           "ont"
+        ]
+      },
+      {
+        "full_name": "williamrowell/wdl-waddle",
+        "html_url": "https://github.com/williamrowell/wdl-waddle",
+        "description": "Find, search, diff and trace the impact of changes in WDL workflows",
+        "language": "Rust",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "cli",
+          "impact-analysis",
+          "openwdl"
         ]
       },
       {
@@ -2031,7 +2031,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -2059,8 +2059,8 @@
         "html_url": "https://github.com/jameshyojaelee/pStash",
         "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
         "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
+        "stargazers_count": 61,
+        "forks_count": 4,
         "topics": [
           "bioinformatics",
           "crispr",
@@ -2097,6 +2097,20 @@
         ]
       },
       {
+        "full_name": "jameshyojaelee/FlowCyto",
+        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
+        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
+        "language": "TypeScript",
+        "stargazers_count": 39,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "fcs",
+          "flow-cytometry",
+          "flowjo"
+        ]
+      },
+      {
         "full_name": "SEEK-Bio/DogmaBench",
         "html_url": "https://github.com/SEEK-Bio/DogmaBench",
         "description": "Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
@@ -2108,20 +2122,6 @@
           "ai4science",
           "benchmark",
           "bioinformatics"
-        ]
-      },
-      {
-        "full_name": "jameshyojaelee/FlowCyto",
-        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
-        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
-        "language": "TypeScript",
-        "stargazers_count": 30,
-        "forks_count": 2,
-        "topics": [
-          "bioinformatics",
-          "fcs",
-          "flow-cytometry",
-          "flowjo"
         ]
       },
       {
@@ -2234,6 +2234,20 @@
         ]
       },
       {
+        "full_name": "asulovar/tagalign",
+        "html_url": "https://github.com/asulovar/tagalign",
+        "description": "Graphless compressed pangenome long-read WGS aligner (PacBio HiFi & ONT) using Sampled Move-TAG indexing",
+        "language": "Rust",
+        "stargazers_count": 8,
+        "forks_count": 2,
+        "topics": [
+          "bioinformatics",
+          "genomics",
+          "hifi",
+          "long-reads"
+        ]
+      },
+      {
         "full_name": "healthlabstech/opencell",
         "html_url": "https://github.com/healthlabstech/opencell",
         "description": "A visual 3D interface for CellGemma (Cell Gemma), Google DeepMind's cell model: predict how genes respond to drugs and CRISPR knockdowns, online or on your own GPU.",
@@ -2259,20 +2273,6 @@
           "codex-skills",
           "graphical-abstract",
           "graphpad-prism"
-        ]
-      },
-      {
-        "full_name": "asulovar/tagalign",
-        "html_url": "https://github.com/asulovar/tagalign",
-        "description": "Graphless compressed pangenome long-read WGS aligner (PacBio HiFi & ONT) using Sampled Move-TAG indexing",
-        "language": "Rust",
-        "stargazers_count": 7,
-        "forks_count": 1,
-        "topics": [
-          "bioinformatics",
-          "genomics",
-          "hifi",
-          "long-reads"
         ]
       },
       {
@@ -2346,20 +2346,6 @@
         ]
       },
       {
-        "full_name": "RongpengGong/PaperMap",
-        "html_url": "https://github.com/RongpengGong/PaperMap",
-        "description": "Local literature knowledge map: PDF → cards, fields, evidence notes, AI chat, citation check. 本地文献知识地图",
-        "language": "Python",
-        "stargazers_count": 5,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "knowledge-map",
-          "literature-review",
-          "llm"
-        ]
-      },
-      {
         "full_name": "RustVibeCoder/RustDNAauditPortable",
         "html_url": "https://github.com/RustVibeCoder/RustDNAauditPortable",
         "description": "100% Local, Portable Genealogical & Medical DNA Audit Utility for Linux, Windows & Android (Microarray, VCF, WGS CRAM/BAM)",
@@ -2371,6 +2357,20 @@
           "23mofang",
           "ancestrydna",
           "android"
+        ]
+      },
+      {
+        "full_name": "RongpengGong/PaperMap",
+        "html_url": "https://github.com/RongpengGong/PaperMap",
+        "description": "Local literature knowledge map: PDF → cards, fields, evidence notes, AI chat, citation check. 本地文献知识地图",
+        "language": "Python",
+        "stargazers_count": 5,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "knowledge-map",
+          "literature-review",
+          "llm"
         ]
       },
       {
@@ -2518,7 +2518,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -2570,6 +2570,20 @@
         ]
       },
       {
+        "full_name": "jameshyojaelee/pStash",
+        "html_url": "https://github.com/jameshyojaelee/pStash",
+        "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
+        "language": "TypeScript",
+        "stargazers_count": 61,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "crispr",
+          "mcp",
+          "molecular-biology"
+        ]
+      },
+      {
         "full_name": "97YearsOldProgrammer/flashalign",
         "html_url": "https://github.com/97YearsOldProgrammer/flashalign",
         "description": "A fast aligner for long DNA and RNA reads.",
@@ -2581,20 +2595,6 @@
           "longread",
           "rna-seq",
           "sequence-alignment"
-        ]
-      },
-      {
-        "full_name": "jameshyojaelee/pStash",
-        "html_url": "https://github.com/jameshyojaelee/pStash",
-        "description": "Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
-        "language": "TypeScript",
-        "stargazers_count": 56,
-        "forks_count": 3,
-        "topics": [
-          "bioinformatics",
-          "crispr",
-          "mcp",
-          "molecular-biology"
         ]
       },
       {
@@ -2654,6 +2654,20 @@
         ]
       },
       {
+        "full_name": "jameshyojaelee/FlowCyto",
+        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
+        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
+        "language": "TypeScript",
+        "stargazers_count": 39,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "fcs",
+          "flow-cytometry",
+          "flowjo"
+        ]
+      },
+      {
         "full_name": "DylanCosto/pasta",
         "html_url": "https://github.com/DylanCosto/pasta",
         "description": "A native Rust SAM/BAM/CRAM/VCF/BCF library, with ntools and vtools",
@@ -2707,20 +2721,6 @@
           "ai4science",
           "benchmark",
           "bioinformatics"
-        ]
-      },
-      {
-        "full_name": "jameshyojaelee/FlowCyto",
-        "html_url": "https://github.com/jameshyojaelee/FlowCyto",
-        "description": "Open-source, local-first, AI-native flow cytometry studio - UMAP/FlowSOM, .fcs, FlowJo .wsp & Prism .pzfx interop, Notion ELN, CLI & MCP",
-        "language": "TypeScript",
-        "stargazers_count": 30,
-        "forks_count": 2,
-        "topics": [
-          "bioinformatics",
-          "fcs",
-          "flow-cytometry",
-          "flowjo"
         ]
       },
       {
@@ -2855,7 +2855,7 @@
         "html_url": "https://github.com/synthetic-sciences/openscience",
         "description": "The open-source AI workbench for scientific research",
         "language": "TypeScript",
-        "stargazers_count": 4494,
+        "stargazers_count": 4493,
         "forks_count": 565,
         "topics": [
           "agent",
@@ -2869,7 +2869,7 @@
         "html_url": "https://github.com/aipoch/medical-research-skills",
         "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
         "language": "Python",
-        "stargazers_count": 2156,
+        "stargazers_count": 2158,
         "forks_count": 217,
         "topics": [
           "ai",
@@ -2883,7 +2883,7 @@
         "html_url": "https://github.com/K-Dense-AI/k-dense-byok",
         "description": "An AI co-scientist running on your desktop. Claude Science but better.",
         "language": "TypeScript",
-        "stargazers_count": 1545,
+        "stargazers_count": 1547,
         "forks_count": 207,
         "topics": [
           "agentic-ai",
@@ -3065,7 +3065,7 @@
         "html_url": "https://github.com/Dsadd4/AgentFigureGallery",
         "description": "Drop-in scientific plotting skill for Claude Code, Codex, Cursor, and other coding agents.",
         "language": "Python",
-        "stargazers_count": 207,
+        "stargazers_count": 213,
         "forks_count": 11,
         "topics": [
           "agent-skill",
@@ -3161,7 +3161,7 @@
         "html_url": "https://github.com/qinheming/BIoClaw",
         "description": null,
         "language": "Python",
-        "stargazers_count": 125,
+        "stargazers_count": 130,
         "forks_count": 0,
         "topics": [
           "ai4science",
@@ -3508,20 +3508,6 @@
         ]
       },
       {
-        "full_name": "PastLiiight/pubmed-biomed-n8n-starter",
-        "html_url": "https://github.com/PastLiiight/pubmed-biomed-n8n-starter",
-        "description": "Free open-source CLI, daily-updating PubMed biomedical signals index & n8n workflow extracting NCT clinical trials, Grant IDs, drug targets & author emails.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "apify",
-          "biomedical",
-          "clinical-trials",
-          "drug-discovery"
-        ]
-      },
-      {
         "full_name": "Yasaswini-ch/mol2pat",
         "html_url": "https://github.com/Yasaswini-ch/mol2pat",
         "description": "Calibrated, uncertainty-aware ML for human pharmacokinetics — from molecular structure to a concentration-time curve with a validated confidence band.",
@@ -3532,6 +3518,20 @@
           "admet",
           "chemprop",
           "conformal-prediction",
+          "drug-discovery"
+        ]
+      },
+      {
+        "full_name": "PastLiiight/pubmed-biomed-n8n-starter",
+        "html_url": "https://github.com/PastLiiight/pubmed-biomed-n8n-starter",
+        "description": "Free open-source CLI, daily-updating PubMed biomedical signals index & n8n workflow extracting NCT clinical trials, Grant IDs, drug targets & author emails.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "apify",
+          "biomedical",
+          "clinical-trials",
           "drug-discovery"
         ]
       },
@@ -3676,17 +3676,17 @@
         ]
       },
       {
-        "full_name": "priyadharsini160-bit/Phytosignal",
-        "html_url": "https://github.com/priyadharsini160-bit/Phytosignal",
-        "description": "An interactive computational immunology platform exploring phytochemical screening, molecular docking, NF-κB signalling and lead prioritization.",
-        "language": "JavaScript",
+        "full_name": "jimmyag2026-prog/ai4bio-benchmark-models",
+        "html_url": "https://github.com/jimmyag2026-prog/ai4bio-benchmark-models",
+        "description": "Structured dataset of AI-for-biology models, benchmarks, model-benchmark pairings, organizations and access (snapshot 2026-12-13)",
+        "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
-          "autodock-vina",
+          "ai-for-science",
+          "benchmark",
           "bioinformatics",
-          "cheminformatics",
-          "computational-biology"
+          "dataset"
         ]
       }
     ],
@@ -3696,7 +3696,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -4041,6 +4041,34 @@
         ]
       },
       {
+        "full_name": "qianrong0709/awesome-peptide-design",
+        "html_url": "https://github.com/qianrong0709/awesome-peptide-design",
+        "description": "Peptide Design Radar · A bilingual literature atlas for peptide discovery, structure prediction, optimization and experimental validation.",
+        "language": "JavaScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "computational-biology",
+          "drug-discovery",
+          "literature-review",
+          "peptide-design"
+        ]
+      },
+      {
+        "full_name": "h7156318030/Micro-Planet-Bioscience",
+        "html_url": "https://github.com/h7156318030/Micro-Planet-Bioscience",
+        "description": "Local-first bilingual biomedical research workbench built on Biomni — multi-role agents, parallel subagents, literature & Office/PDF review, 965+ scientific skills, and offline-verifiable audit replay.",
+        "language": "Python",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "ai-agent",
+          "bioinformatics",
+          "biomedical-research",
+          "biomedicine"
+        ]
+      },
+      {
         "full_name": "Wu-Junqi/biotask-lens",
         "html_url": "https://github.com/Wu-Junqi/biotask-lens",
         "description": "Biomedical & drug discovery AI agent benchmark task library | 生物医药与药物发现智能体评测题库 · Original prompts, evaluation methods & task design.",
@@ -4081,34 +4109,6 @@
           "biophysics",
           "computational-biology"
         ]
-      },
-      {
-        "full_name": "qianrong0709/awesome-peptide-design",
-        "html_url": "https://github.com/qianrong0709/awesome-peptide-design",
-        "description": "Peptide Design Radar · A bilingual literature atlas for peptide discovery, structure prediction, optimization and experimental validation.",
-        "language": "JavaScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "computational-biology",
-          "drug-discovery",
-          "literature-review",
-          "peptide-design"
-        ]
-      },
-      {
-        "full_name": "h7156318030/Micro-Planet-Bioscience",
-        "html_url": "https://github.com/h7156318030/Micro-Planet-Bioscience",
-        "description": "Local-first bilingual biomedical research workbench built on Biomni — multi-role agents, parallel subagents, literature & Office/PDF review, 965+ scientific skills, and offline-verifiable audit replay.",
-        "language": "Python",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "ai-agent",
-          "bioinformatics",
-          "biomedical-research",
-          "biomedicine"
-        ]
       }
     ],
     "drug-discovery|90": [
@@ -4117,7 +4117,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -4197,6 +4197,20 @@
         ]
       },
       {
+        "full_name": "NVIDIA-BioNeMo/agent-for-lifesciences",
+        "html_url": "https://github.com/NVIDIA-BioNeMo/agent-for-lifesciences",
+        "description": "Agent harness for molecular science with tools and workflows for molecule design, protein design, and structure understanding",
+        "language": "Python",
+        "stargazers_count": 18,
+        "forks_count": 4,
+        "topics": [
+          "biology",
+          "chemistry",
+          "computational-biology",
+          "computational-chemistry"
+        ]
+      },
+      {
         "full_name": "khelverskovp/atom-jepa",
         "html_url": "https://github.com/khelverskovp/atom-jepa",
         "description": "Atom-JEPA: Joint-Embedding Predictive Architecture for 3D Atomistic Systems",
@@ -4208,20 +4222,6 @@
           "admet-prediction",
           "cuequivariance",
           "deep-learning"
-        ]
-      },
-      {
-        "full_name": "NVIDIA-BioNeMo/agent-for-lifesciences",
-        "html_url": "https://github.com/NVIDIA-BioNeMo/agent-for-lifesciences",
-        "description": "Agent harness for molecular science with tools and workflows for molecule design, protein design, and structure understanding",
-        "language": "Python",
-        "stargazers_count": 17,
-        "forks_count": 4,
-        "topics": [
-          "biology",
-          "chemistry",
-          "computational-biology",
-          "computational-chemistry"
         ]
       },
       {
@@ -4271,7 +4271,7 @@
         "html_url": "https://github.com/syntheticgestalt/zao",
         "description": "A molecular foundation model that reads each molecule as a set of conformers. SMILES in, 2,048-dimensional embeddings out, with ready-made scikit-learn estimators.",
         "language": "Python",
-        "stargazers_count": 10,
+        "stargazers_count": 11,
         "forks_count": 0,
         "topics": [
           "cheminformatics",
@@ -4539,7 +4539,7 @@
         "html_url": "https://github.com/K-Dense-AI/k-dense-byok",
         "description": "An AI co-scientist running on your desktop. Claude Science but better.",
         "language": "TypeScript",
-        "stargazers_count": 1545,
+        "stargazers_count": 1547,
         "forks_count": 207,
         "topics": [
           "agentic-ai",
@@ -4623,7 +4623,7 @@
         "html_url": "https://github.com/qinheming/BIoClaw",
         "description": null,
         "language": "Python",
-        "stargazers_count": 125,
+        "stargazers_count": 130,
         "forks_count": 0,
         "topics": [
           "ai4science",
@@ -4693,7 +4693,7 @@
         "html_url": "https://github.com/NVIDIA-BioNeMo/BioNeMo-Inference-Runtime",
         "description": "Easy, fast, and memory-efficient structure prediction inference",
         "language": "Python",
-        "stargazers_count": 91,
+        "stargazers_count": 93,
         "forks_count": 11,
         "topics": [
           "cuda",
@@ -4721,7 +4721,7 @@
         "html_url": "https://github.com/awslabs/hcls-agent-skills",
         "description": "Open-source healthcare AI agent skills and life sciences agent skills. 43 skills for medical coding, risk adjustment, claims analytics, quality measures, genomics, imaging, and drug discovery across 13 HCLS domains.",
         "language": "Python",
-        "stargazers_count": 81,
+        "stargazers_count": 83,
         "forks_count": 15,
         "topics": [
           "agent-skills",
@@ -4735,7 +4735,7 @@
         "html_url": "https://github.com/hentablihamza/practical-biopython-course",
         "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phylogenetics, and protein-ligand structures, following the drug target EGFR with real public data.",
         "language": "Jupyter Notebook",
-        "stargazers_count": 78,
+        "stargazers_count": 79,
         "forks_count": 26,
         "topics": [
           "bioinformatics",
@@ -5027,7 +5027,7 @@
       {
         "full_name": "welyt/biopack",
         "html_url": "https://github.com/welyt/biopack",
-        "description": "BioPack — lossless FASTQ compression, BAM archiving and NGS storage management for Linux. Reference-free and reference-based compression, batch verification and recovery.",
+        "description": "Lossless FASTQ and BAM compression. Store more sequencing data and restore one sample at a time.",
         "language": null,
         "stargazers_count": 1,
         "forks_count": 0,
@@ -5050,20 +5050,6 @@
           "bioinformatics",
           "bwa",
           "exome"
-        ]
-      },
-      {
-        "full_name": "SorceryLabsHQ/bioinformatics-studio",
-        "html_url": "https://github.com/SorceryLabsHQ/bioinformatics-studio",
-        "description": "The open-source computational biology harness for all your research workflows.",
-        "language": "TypeScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "ai-agent",
-          "bioinformatics",
-          "cheminformatics",
-          "computational-biology"
         ]
       },
       {
@@ -5092,6 +5078,20 @@
           "computational-biology",
           "genomics",
           "microbial-genomics"
+        ]
+      },
+      {
+        "full_name": "SorceryLabsHQ/bioinformatics-studio",
+        "html_url": "https://github.com/SorceryLabsHQ/bioinformatics-studio",
+        "description": "The open-source computational biology harness for all your research workflows.",
+        "language": "TypeScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "ai-agent",
+          "bioinformatics",
+          "cheminformatics",
+          "computational-biology"
         ]
       },
       {
@@ -5151,48 +5151,6 @@
         ]
       },
       {
-        "full_name": "usants/carryScan",
-        "html_url": "https://github.com/usants/carryScan",
-        "description": "Local-first 30x WGS carrier screening across ~5,100 disease genes from GRCh38 gVCF + FASTQs — zero cloud upload, no full BAM required.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "carrier-screening",
-          "clinvar",
-          "genomics"
-        ]
-      },
-      {
-        "full_name": "priyadharsini160-bit/OryzaVerse",
-        "html_url": "https://github.com/priyadharsini160-bit/OryzaVerse",
-        "description": "An interactive agricultural bioinformatics platform exploring rice genetics, starch properties, grain characteristics and computational analysis.",
-        "language": "JavaScript",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "agriculture",
-          "bioinformatics",
-          "computational-biology",
-          "data-visualization"
-        ]
-      },
-      {
-        "full_name": "shaharharel/BE-RNAmap",
-        "html_url": "https://github.com/shaharharel/BE-RNAmap",
-        "description": "Predicting guide-independent RNA off-target editing by base editors, and using it to define small high-yield sequencing panels. Code for the accompanying manuscript.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "base-editing",
-          "bioinformatics",
-          "deep-learning",
-          "genomics"
-        ]
-      },
-      {
         "full_name": "WhiskyBoss/genomic-phylodynamics",
         "html_url": "https://github.com/WhiskyBoss/genomic-phylodynamics",
         "description": "基因體親緣動力學互動模擬：重建傳播樹並估計有效族群大小 Ne(t)",
@@ -5232,6 +5190,48 @@
           "cancer-research",
           "capstone-project",
           "cox-regression"
+        ]
+      },
+      {
+        "full_name": "usants/carryScan",
+        "html_url": "https://github.com/usants/carryScan",
+        "description": "Local-first 30x WGS carrier screening across ~5,100 disease genes from GRCh38 gVCF + FASTQs — zero cloud upload, no full BAM required.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "carrier-screening",
+          "clinvar",
+          "genomics"
+        ]
+      },
+      {
+        "full_name": "priyadharsini160-bit/OryzaVerse",
+        "html_url": "https://github.com/priyadharsini160-bit/OryzaVerse",
+        "description": "An interactive agricultural bioinformatics platform exploring rice genetics, starch properties, grain characteristics and computational analysis.",
+        "language": "JavaScript",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "agriculture",
+          "bioinformatics",
+          "computational-biology",
+          "data-visualization"
+        ]
+      },
+      {
+        "full_name": "shaharharel/BE-RNAmap",
+        "html_url": "https://github.com/shaharharel/BE-RNAmap",
+        "description": "Predicting guide-independent RNA off-target editing by base editors, and using it to define small high-yield sequencing panels. Code for the accompanying manuscript.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "base-editing",
+          "bioinformatics",
+          "deep-learning",
+          "genomics"
         ]
       },
       {
@@ -5360,16 +5360,16 @@
         ]
       },
       {
-        "full_name": "TheoremaAI/theorema-cell-1",
-        "html_url": "https://github.com/TheoremaAI/theorema-cell-1",
-        "description": "Single-cell genetic perturbation response predictor across cellular contexts, unseen genes, and gene combinations (Theorema-Cell-1)",
-        "language": null,
+        "full_name": "benthepythondev00/bioconductor-packages-scraper-n8n-workflow",
+        "html_url": "https://github.com/benthepythondev00/bioconductor-packages-scraper-n8n-workflow",
+        "description": "Importable n8n workflow and GitHub Action for the Bioconductor Packages Scraper Apify Actor: monitor packages by query, detect new and changed packages, Slack digest and Google Sheets",
+        "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
+          "apify",
+          "bioconductor",
           "bioinformatics",
-          "computational-biology",
-          "crispr",
           "genomics"
         ]
       }
@@ -5448,8 +5448,8 @@
         "html_url": "https://github.com/asulovar/tagalign",
         "description": "Graphless compressed pangenome long-read WGS aligner (PacBio HiFi & ONT) using Sampled Move-TAG indexing",
         "language": "Rust",
-        "stargazers_count": 7,
-        "forks_count": 1,
+        "stargazers_count": 8,
+        "forks_count": 2,
         "topics": [
           "bioinformatics",
           "genomics",
@@ -5584,20 +5584,6 @@
         ]
       },
       {
-        "full_name": "openplasmid/openplasmid",
-        "html_url": "https://github.com/openplasmid/openplasmid",
-        "description": "Free, local-first desktop software and open-source BSD 3-Clause Python bioinformatics engine for molecular cloning and plasmid design",
-        "language": "Python",
-        "stargazers_count": 3,
-        "forks_count": 1,
-        "topics": [
-          "artificial-intelligence",
-          "bioinformatics",
-          "bioinformatics-tool",
-          "genomic-data-analysis"
-        ]
-      },
-      {
         "full_name": "ruther-star/alphagenome-console",
         "html_url": "https://github.com/ruther-star/alphagenome-console",
         "description": "面向 Google DeepMind AlphaGenome 的零代码本地图形工作台（中英双语、多组学轨道浏览与离线 HTML 报告）| Zero-code local graphical workbench for Google DeepMind's AlphaGenome",
@@ -5609,6 +5595,20 @@
           "bioinformatics",
           "deepmind",
           "fastapi"
+        ]
+      },
+      {
+        "full_name": "openplasmid/openplasmid",
+        "html_url": "https://github.com/openplasmid/openplasmid",
+        "description": "Free, local-first desktop software and open-source BSD 3-Clause Python bioinformatics engine for molecular cloning and plasmid design",
+        "language": "Python",
+        "stargazers_count": 3,
+        "forks_count": 1,
+        "topics": [
+          "artificial-intelligence",
+          "bioinformatics",
+          "bioinformatics-tool",
+          "genomic-data-analysis"
         ]
       },
       {
@@ -6059,6 +6059,20 @@
         ]
       },
       {
+        "full_name": "asulovar/tagalign",
+        "html_url": "https://github.com/asulovar/tagalign",
+        "description": "Graphless compressed pangenome long-read WGS aligner (PacBio HiFi & ONT) using Sampled Move-TAG indexing",
+        "language": "Rust",
+        "stargazers_count": 8,
+        "forks_count": 2,
+        "topics": [
+          "bioinformatics",
+          "genomics",
+          "hifi",
+          "long-reads"
+        ]
+      },
+      {
         "full_name": "Gentlenmoron/ieiprio",
         "html_url": "https://github.com/Gentlenmoron/ieiprio",
         "description": "Priorización de variantes en errores innatos de la inmunidad desde VCF, Sanger, FASTA o texto",
@@ -6084,20 +6098,6 @@
           "bioinformatics",
           "dna",
           "foundation-models"
-        ]
-      },
-      {
-        "full_name": "asulovar/tagalign",
-        "html_url": "https://github.com/asulovar/tagalign",
-        "description": "Graphless compressed pangenome long-read WGS aligner (PacBio HiFi & ONT) using Sampled Move-TAG indexing",
-        "language": "Rust",
-        "stargazers_count": 7,
-        "forks_count": 1,
-        "topics": [
-          "bioinformatics",
-          "genomics",
-          "hifi",
-          "long-reads"
         ]
       },
       {
@@ -6199,17 +6199,17 @@
         ]
       },
       {
-        "full_name": "DylanCosto/telocroc",
-        "html_url": "https://github.com/DylanCosto/telocroc",
-        "description": "Fast allele-specific telomere length from PacBio HiFi and Oxford Nanopore reads",
-        "language": "Rust",
+        "full_name": "Rakshit-Bioinfo/Human-Globin-DNA-Analyzer",
+        "html_url": "https://github.com/Rakshit-Bioinfo/Human-Globin-DNA-Analyzer",
+        "description": "Pure Python bioinformatics pipeline to parse the Human Beta-Globin (HBB) FASTA sequence, calculate GC/AT content, and convert DNA to mRNA.",
+        "language": "Python",
         "stargazers_count": 3,
         "forks_count": 0,
         "topics": [
           "bioinformatics",
+          "dna",
           "genomics",
-          "long-reads",
-          "nanopore"
+          "hbb"
         ]
       }
     ],
@@ -6219,7 +6219,7 @@
         "html_url": "https://github.com/aipoch/medical-research-skills",
         "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
         "language": "Python",
-        "stargazers_count": 2156,
+        "stargazers_count": 2158,
         "forks_count": 217,
         "topics": [
           "ai",
@@ -6325,6 +6325,20 @@
         ]
       },
       {
+        "full_name": "awslabs/hcls-agent-skills",
+        "html_url": "https://github.com/awslabs/hcls-agent-skills",
+        "description": "Open-source healthcare AI agent skills and life sciences agent skills. 43 skills for medical coding, risk adjustment, claims analytics, quality measures, genomics, imaging, and drug discovery across 13 HCLS domains.",
+        "language": "Python",
+        "stargazers_count": 83,
+        "forks_count": 15,
+        "topics": [
+          "agent-skills",
+          "biomedical",
+          "claims-processing",
+          "drug-discovery"
+        ]
+      },
+      {
         "full_name": "ElliotXie/autozyme",
         "html_url": "https://github.com/ElliotXie/autozyme",
         "description": "Autonomous multi-agent framework to optimize scientific software",
@@ -6336,20 +6350,6 @@
           "agentic-ai",
           "ai-agents",
           "bioinformatics"
-        ]
-      },
-      {
-        "full_name": "awslabs/hcls-agent-skills",
-        "html_url": "https://github.com/awslabs/hcls-agent-skills",
-        "description": "Open-source healthcare AI agent skills and life sciences agent skills. 43 skills for medical coding, risk adjustment, claims analytics, quality measures, genomics, imaging, and drug discovery across 13 HCLS domains.",
-        "language": "Python",
-        "stargazers_count": 81,
-        "forks_count": 15,
-        "topics": [
-          "agent-skills",
-          "biomedical",
-          "claims-processing",
-          "drug-discovery"
         ]
       },
       {
@@ -6526,7 +6526,7 @@
         "description": "AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with an interactive 3D protein structure. Research prototype, not for clinical use.",
         "language": "TypeScript",
         "stargazers_count": 39,
-        "forks_count": 0,
+        "forks_count": 1,
         "topics": [
           "ai-agents",
           "alphafold",
@@ -6926,6 +6926,20 @@
         ]
       },
       {
+        "full_name": "Sparky-Gem-RD/v42-inducible-aav-switch",
+        "html_url": "https://github.com/Sparky-Gem-RD/v42-inducible-aav-switch",
+        "description": "Open-science computational design & BSL-1 falsification panel for V4.2-Freeze, a 3.1 kb inducible dual-gate + SNRPA-clamped AAV gene-circuit architecture.",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "aav",
+          "computational-biology",
+          "gene-circuits",
+          "gene-therapy"
+        ]
+      },
+      {
         "full_name": "Arpan-Nishu/Arpan-Nishu.github.io",
         "html_url": "https://github.com/Arpan-Nishu/Arpan-Nishu.github.io",
         "description": "Academic & Open-Science Portfolio Website (GitHub Pages) for Arpan Nishu, IIT Guwahati",
@@ -6937,6 +6951,48 @@
           "github-pages",
           "iit-guwahati",
           "open-science"
+        ]
+      },
+      {
+        "full_name": "patrickiben/cellgemma-matching-bounds",
+        "html_url": "https://github.com/patrickiben/cellgemma-matching-bounds",
+        "description": "Sharp linear-assignment bounds for auditing donor-representation matching in T-cell forecasting (CellGemma E4B case study): standalone preprint, <1 s stdlib verification kit, full reconstruction, and 46-passage interactive companion suite.",
+        "language": "R",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "assignment-problem",
+          "bioinformatics",
+          "cellgemma",
+          "combinatorial-optimization"
+        ]
+      },
+      {
+        "full_name": "hentablihamza/scanpy-single-cell-course",
+        "html_url": "https://github.com/hentablihamza/scanpy-single-cell-course",
+        "description": "A hands-on Scanpy course for single-cell RNA-seq analysis, from AnnData to trajectories",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "computational-biology",
+          "python",
+          "scanpy"
+        ]
+      },
+      {
+        "full_name": "boss8523/pbmc3k-single-cell-clustering",
+        "html_url": "https://github.com/boss8523/pbmc3k-single-cell-clustering",
+        "description": "Single-cell clustering and cell-type annotation of 10x PBMC 3k with scanpy: QC, PCA, UMAP, Leiden resolution comparison, marker genes",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "clustering",
+          "computational-biology",
+          "leiden"
         ]
       },
       {
@@ -6994,62 +7050,6 @@
           "boolean-networks",
           "cancer-research"
         ]
-      },
-      {
-        "full_name": "hentablihamza/scanpy-single-cell-course",
-        "html_url": "https://github.com/hentablihamza/scanpy-single-cell-course",
-        "description": "A hands-on Scanpy course for single-cell RNA-seq analysis, from AnnData to trajectories",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "computational-biology",
-          "python",
-          "scanpy"
-        ]
-      },
-      {
-        "full_name": "boss8523/pbmc3k-single-cell-clustering",
-        "html_url": "https://github.com/boss8523/pbmc3k-single-cell-clustering",
-        "description": "Single-cell clustering and cell-type annotation of 10x PBMC 3k with scanpy: QC, PCA, UMAP, Leiden resolution comparison, marker genes",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "clustering",
-          "computational-biology",
-          "leiden"
-        ]
-      },
-      {
-        "full_name": "patrickiben/cellgemma-matching-bounds",
-        "html_url": "https://github.com/patrickiben/cellgemma-matching-bounds",
-        "description": "Sharp linear-assignment bounds for auditing donor-representation matching in T-cell forecasting (CellGemma E4B case study): standalone preprint, <1 s stdlib verification kit, full reconstruction, and 46-passage interactive companion suite.",
-        "language": "R",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "assignment-problem",
-          "bioinformatics",
-          "cellgemma",
-          "combinatorial-optimization"
-        ]
-      },
-      {
-        "full_name": "Russellrezagh/virtual-cell-lineup",
-        "html_url": "https://github.com/Russellrezagh/virtual-cell-lineup",
-        "description": "NeurIPS 2026 ML Intern Reproduction Hackathon entry · Can the wrong gene be a better match? An interactive virtual cell explainer and Queue Audit, from Table 15 of Zhang et al.",
-        "language": "HTML",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "computational-biology",
-          "interactive-explainer",
-          "neurips-2026",
-          "perturbation-prediction"
-        ]
       }
     ],
     "computational-biology|30": [
@@ -7072,7 +7072,7 @@
         "html_url": "https://github.com/riqiangyan/tobit-ge-bo",
         "description": "Global-Epistasis Warped Tobit Gaussian Processes for Active Learning-Assisted Directed Evolution",
         "language": "Python",
-        "stargazers_count": 30,
+        "stargazers_count": 29,
         "forks_count": 15,
         "topics": [
           "active-learning",
@@ -7403,34 +7403,6 @@
         ]
       },
       {
-        "full_name": "qianrong0709/awesome-peptide-design",
-        "html_url": "https://github.com/qianrong0709/awesome-peptide-design",
-        "description": "Peptide Design Radar · A bilingual literature atlas for peptide discovery, structure prediction, optimization and experimental validation.",
-        "language": "JavaScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "computational-biology",
-          "drug-discovery",
-          "literature-review",
-          "peptide-design"
-        ]
-      },
-      {
-        "full_name": "zuhalsicim/esm2-precision-audit",
-        "html_url": "https://github.com/zuhalsicim/esm2-precision-audit",
-        "description": "Precision audit of Meta ESM-2 (8M and 35M): 2% PPPL drift hides contact-map collapse and mutation-ranking inversions; a <1% fp32 guard recovers both.",
-        "language": "Python",
-        "stargazers_count": 1,
-        "forks_count": 1,
-        "topics": [
-          "ai-for-science",
-          "bioinformatics",
-          "computational-biology",
-          "esm2"
-        ]
-      },
-      {
         "full_name": "scalingx666-ai/disease-target-drug-db",
         "html_url": "https://github.com/scalingx666-ai/disease-target-drug-db",
         "description": "50,456-paper disease–target–drug corpus: 63 paper-backed + clinical-translation triples, 34 cardinality-aware benchmark anchors, 1,338 auto candidates, SQLite/CSV/JSONL + 65k-dim seen-index.",
@@ -7470,6 +7442,34 @@
           "bioinformatics",
           "cksaap",
           "computational-biology"
+        ]
+      },
+      {
+        "full_name": "qianrong0709/awesome-peptide-design",
+        "html_url": "https://github.com/qianrong0709/awesome-peptide-design",
+        "description": "Peptide Design Radar · A bilingual literature atlas for peptide discovery, structure prediction, optimization and experimental validation.",
+        "language": "JavaScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "computational-biology",
+          "drug-discovery",
+          "literature-review",
+          "peptide-design"
+        ]
+      },
+      {
+        "full_name": "zuhalsicim/esm2-precision-audit",
+        "html_url": "https://github.com/zuhalsicim/esm2-precision-audit",
+        "description": "Precision audit of Meta ESM-2 (8M and 35M): 2% PPPL drift hides contact-map collapse and mutation-ranking inversions; a <1% fp32 guard recovers both.",
+        "language": "Python",
+        "stargazers_count": 1,
+        "forks_count": 1,
+        "topics": [
+          "ai-for-science",
+          "bioinformatics",
+          "computational-biology",
+          "esm2"
         ]
       }
     ],
@@ -7549,7 +7549,7 @@
         "html_url": "https://github.com/riqiangyan/tobit-ge-bo",
         "description": "Global-Epistasis Warped Tobit Gaussian Processes for Active Learning-Assisted Directed Evolution",
         "language": "Python",
-        "stargazers_count": 30,
+        "stargazers_count": 29,
         "forks_count": 15,
         "topics": [
           "active-learning",
@@ -7591,13 +7591,27 @@
         "html_url": "https://github.com/NVIDIA-BioNeMo/agent-for-lifesciences",
         "description": "Agent harness for molecular science with tools and workflows for molecule design, protein design, and structure understanding",
         "language": "Python",
-        "stargazers_count": 17,
+        "stargazers_count": 18,
         "forks_count": 4,
         "topics": [
           "biology",
           "chemistry",
           "computational-biology",
           "computational-chemistry"
+        ]
+      },
+      {
+        "full_name": "robert-mcdermott/cytoweave",
+        "html_url": "https://github.com/robert-mcdermott/cytoweave",
+        "description": "Free, open-source flow cytometry analysis workbench for conventional, spectral and mass cytometry. Gating, compensation, spectral unmixing, QC, clustering/UMAP, statistics and publication figures. Runs locally, your data never leaves your machine. Includes MCP server for AI agents, and Python and R API clients.",
+        "language": "JavaScript",
+        "stargazers_count": 12,
+        "forks_count": 4,
+        "topics": [
+          "bioinformatics",
+          "computational-biology",
+          "cytometry",
+          "fcs"
         ]
       },
       {
@@ -7612,20 +7626,6 @@
           "ai-agents",
           "alphafold",
           "bioinformatics"
-        ]
-      },
-      {
-        "full_name": "robert-mcdermott/cytoweave",
-        "html_url": "https://github.com/robert-mcdermott/cytoweave",
-        "description": "Free, open-source flow cytometry analysis workbench for conventional, spectral and mass cytometry. Gating, compensation, spectral unmixing, QC, clustering/UMAP, statistics and publication figures. Runs locally, your data never leaves your machine. Includes MCP server for AI agents, and Python and R API clients.",
-        "language": "JavaScript",
-        "stargazers_count": 11,
-        "forks_count": 3,
-        "topics": [
-          "bioinformatics",
-          "computational-biology",
-          "cytometry",
-          "fcs"
         ]
       },
       {
@@ -7901,7 +7901,7 @@
         "html_url": "https://github.com/aipoch/medical-research-skills",
         "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
         "language": "Python",
-        "stargazers_count": 2156,
+        "stargazers_count": 2158,
         "forks_count": 217,
         "topics": [
           "ai",
@@ -7971,7 +7971,7 @@
         "html_url": "https://github.com/qinheming/BIoClaw",
         "description": null,
         "language": "Python",
-        "stargazers_count": 125,
+        "stargazers_count": 130,
         "forks_count": 0,
         "topics": [
           "ai4science",
@@ -8168,7 +8168,7 @@
         "description": "AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with an interactive 3D protein structure. Research prototype, not for clinical use.",
         "language": "TypeScript",
         "stargazers_count": 39,
-        "forks_count": 0,
+        "forks_count": 1,
         "topics": [
           "ai-agents",
           "alphafold",
@@ -8251,7 +8251,7 @@
         "html_url": "https://github.com/riqiangyan/tobit-ge-bo",
         "description": "Global-Epistasis Warped Tobit Gaussian Processes for Active Learning-Assisted Directed Evolution",
         "language": "Python",
-        "stargazers_count": 30,
+        "stargazers_count": 29,
         "forks_count": 15,
         "topics": [
           "active-learning",
@@ -8303,17 +8303,17 @@
         ]
       },
       {
-        "full_name": "Xooter/Open-Microcosm",
-        "html_url": "https://github.com/Xooter/Open-Microcosm",
-        "description": "Open-source virtual microscope lab: real microorganisms, cell cultures and plant tissues whose life emerges from physics (soft bodies, low-Reynolds fluid, chemistry). Reproducible and measurable, for research and teaching.",
-        "language": "C++",
+        "full_name": "kaipengm2/Virtual-Cell-Challenge-2026",
+        "html_url": "https://github.com/kaipengm2/Virtual-Cell-Challenge-2026",
+        "description": "A Simple Atlas Transfer Method · Top 100 on the Public Leaderboard (#82) · Score: 0.1545618019 · September 10, 2026",
+        "language": "Python",
         "stargazers_count": 23,
-        "forks_count": 2,
+        "forks_count": 4,
         "topics": [
-          "biology",
-          "biophysics",
-          "cell-biology",
-          "computational-biology"
+          "computational-biology",
+          "perturb-seq",
+          "perturbation-prediction",
+          "scrna-seq"
         ]
       }
     ],
@@ -8361,20 +8361,6 @@
         ]
       },
       {
-        "full_name": "Moscenk/Carbene",
-        "html_url": "https://github.com/Moscenk/Carbene",
-        "description": "A local-first, offline-capable desktop chemistry workbench built with Rust (chem-core BE-matrix engine), React/TypeScript 2D editor & labs, and real-time 3D conformers.",
-        "language": "TypeScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "3dmol",
-          "agplv3",
-          "cheminformatics",
-          "chemistry"
-        ]
-      },
-      {
         "full_name": "SorceryLabsHQ/bioinformatics-studio",
         "html_url": "https://github.com/SorceryLabsHQ/bioinformatics-studio",
         "description": "The open-source computational biology harness for all your research workflows.",
@@ -8400,6 +8386,20 @@
           "chemical-space",
           "cheminformatics",
           "computational-chemistry"
+        ]
+      },
+      {
+        "full_name": "Moscenk/Carbene",
+        "html_url": "https://github.com/Moscenk/Carbene",
+        "description": "A local-first, offline-capable desktop chemistry workbench built with Rust (chem-core BE-matrix engine), React/TypeScript 2D editor & labs, and real-time 3D conformers.",
+        "language": "TypeScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "3dmol",
+          "agplv3",
+          "cheminformatics",
+          "chemistry"
         ]
       },
       {
@@ -8445,20 +8445,6 @@
         ]
       },
       {
-        "full_name": "AdhishMazumder/SMILESCleaner",
-        "html_url": "https://github.com/AdhishMazumder/SMILESCleaner",
-        "description": "A Python-based cheminformatics toolkit for SMILES validation, canonicalisation, molecular standardisation, duplicate detection, molecular descriptor calculation, and chemical dataset quality control using RDKit.",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "chemical-data",
-          "chemical-informatics",
-          "cheminformatics",
-          "data-cleaning"
-        ]
-      },
-      {
         "full_name": "AdhishMazumder/ChemCluster",
         "html_url": "https://github.com/AdhishMazumder/ChemCluster",
         "description": "A Python and RDKit-based toolkit for molecular similarity analysis, Morgan fingerprint generation, Tanimoto similarity calculations, hierarchical clustering, and chemical-space visualisation.",
@@ -8484,6 +8470,20 @@
           "directed-acyclic-graph",
           "graph-neural-networks",
           "mass-spectrometry"
+        ]
+      },
+      {
+        "full_name": "AdhishMazumder/SMILESCleaner",
+        "html_url": "https://github.com/AdhishMazumder/SMILESCleaner",
+        "description": "A Python-based cheminformatics toolkit for SMILES validation, canonicalisation, molecular standardisation, duplicate detection, molecular descriptor calculation, and chemical dataset quality control using RDKit.",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "chemical-data",
+          "chemical-informatics",
+          "cheminformatics",
+          "data-cleaning"
         ]
       },
       {
@@ -8529,45 +8529,45 @@
         ]
       },
       {
-        "full_name": "LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
-        "html_url": "https://github.com/LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
-        "description": "Uncertainty- and applicability-domain-aware multi-objective re-ranker for drug perturbation prioritization on Google CellGemma (CPU-reproducible)",
-        "language": "Jupyter Notebook",
+        "full_name": "amrrs/casmi-2026",
+        "html_url": "https://github.com/amrrs/casmi-2026",
+        "description": "Enveda CASMI 2026 | A molecular ranking solution, 38 submissions and what our validation missed",
+        "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
-          "applicability-domain",
-          "cellgemma",
           "cheminformatics",
-          "drug-discovery"
+          "cross-validation",
+          "kaggle",
+          "learning-to-rank"
         ]
       },
       {
-        "full_name": "bocchitheduel/casmi26-wave4b-private-best",
-        "html_url": "https://github.com/bocchitheduel/casmi26-wave4b-private-best",
-        "description": "CASMI 2026 (Enveda) — local private-LB-best solution (Wave 4B, private 0.394): FwdFrag + FragFormer + H1 meta-ranker on the 0.537 checkpoint-1 pipeline",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "casmi",
-          "cheminformatics",
-          "drug-discovery",
-          "kaggle"
-        ]
-      },
-      {
-        "full_name": "seren-aitchison/herg-conformal-prediction-under-shift",
-        "html_url": "https://github.com/seren-aitchison/herg-conformal-prediction-under-shift",
-        "description": "Conformal prediction intervals for hERG potency on real ChEMBL data, measuring how the coverage guarantee breaks on new chemistry and how calibration can restore it.",
+        "full_name": "seren-aitchison/herg-gnn-vs-fingerprints",
+        "html_url": "https://github.com/seren-aitchison/herg-gnn-vs-fingerprints",
+        "description": "Fair head-to-head of a graph neural network vs a Morgan-fingerprint random forest for hERG potency, under identical random and scaffold splits on real ChEMBL data.",
         "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
           "chembl",
           "cheminformatics",
-          "conformal-prediction",
-          "qsar"
+          "graph-neural-network",
+          "pytorch-geometric"
+        ]
+      },
+      {
+        "full_name": "geminaldiol2333-commits/decimer-torch",
+        "html_url": "https://github.com/geminaldiol2333-commits/decimer-torch",
+        "description": "Pure PyTorch + CUDA 13.0 reimplementation of DECIMER 2.7.1-2.8.1 with CUDA Graph KV-cache, beam search (predict_top_k), and zero-TF SavedModel to safetensors conversion.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "cheminformatics",
+          "chemistry",
+          "cuda",
+          "decimer"
         ]
       },
       {
@@ -8613,45 +8613,31 @@
         ]
       },
       {
-        "full_name": "amrrs/casmi-2026",
-        "html_url": "https://github.com/amrrs/casmi-2026",
-        "description": "Enveda CASMI 2026 | A molecular ranking solution, 38 submissions and what our validation missed",
-        "language": "Python",
+        "full_name": "LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+        "html_url": "https://github.com/LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+        "description": "Uncertainty- and applicability-domain-aware multi-objective re-ranker for drug perturbation prioritization on Google CellGemma (CPU-reproducible)",
+        "language": "Jupyter Notebook",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
+          "applicability-domain",
+          "cellgemma",
           "cheminformatics",
-          "cross-validation",
-          "kaggle",
-          "learning-to-rank"
+          "drug-discovery"
         ]
       },
       {
-        "full_name": "seren-aitchison/herg-gnn-vs-fingerprints",
-        "html_url": "https://github.com/seren-aitchison/herg-gnn-vs-fingerprints",
-        "description": "Fair head-to-head of a graph neural network vs a Morgan-fingerprint random forest for hERG potency, under identical random and scaffold splits on real ChEMBL data.",
-        "language": "Python",
+        "full_name": "bocchitheduel/casmi26-wave4b-private-best",
+        "html_url": "https://github.com/bocchitheduel/casmi26-wave4b-private-best",
+        "description": "CASMI 2026 (Enveda) — local private-LB-best solution (Wave 4B, private 0.394): FwdFrag + FragFormer + H1 meta-ranker on the 0.537 checkpoint-1 pipeline",
+        "language": "Jupyter Notebook",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
-          "chembl",
+          "casmi",
           "cheminformatics",
-          "graph-neural-network",
-          "pytorch-geometric"
-        ]
-      },
-      {
-        "full_name": "geminaldiol2333-commits/decimer-torch",
-        "html_url": "https://github.com/geminaldiol2333-commits/decimer-torch",
-        "description": "Pure PyTorch + CUDA 13.0 reimplementation of DECIMER 2.7.1-2.8.1 with CUDA Graph KV-cache, beam search (predict_top_k), and zero-TF SavedModel to safetensors conversion.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "cheminformatics",
-          "chemistry",
-          "cuda",
-          "decimer"
+          "drug-discovery",
+          "kaggle"
         ]
       },
       {
@@ -8669,17 +8655,17 @@
         ]
       },
       {
-        "full_name": "na-memon/analytical-method-validation-toolkit",
-        "html_url": "https://github.com/na-memon/analytical-method-validation-toolkit",
-        "description": "Python toolkit for HPLC analytical method validation based on ICH Q2 guidelines, including linearity, accuracy, precision, robustness, specificity, stability, charts, Excel reports, and PDF reporting.",
+        "full_name": "seren-aitchison/herg-conformal-prediction-under-shift",
+        "html_url": "https://github.com/seren-aitchison/herg-conformal-prediction-under-shift",
+        "description": "Conformal prediction intervals for hERG potency on real ChEMBL data, measuring how the coverage guarantee breaks on new chemistry and how calibration can restore it.",
         "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
-          "analytical-chemistry",
+          "chembl",
           "cheminformatics",
-          "excel-automation",
-          "hplc"
+          "conformal-prediction",
+          "qsar"
         ]
       },
       {
@@ -8711,17 +8697,17 @@
         ]
       },
       {
-        "full_name": "samfield1/claude-chemistry",
-        "html_url": "https://github.com/samfield1/claude-chemistry",
-        "description": "A chemistry harness for Claude, measured against Anthropic's own 2026 chemistry results: better NMR prediction on the same model, 8x faster and 9x cheaper NMR processing.",
+        "full_name": "na-memon/analytical-method-validation-toolkit",
+        "html_url": "https://github.com/na-memon/analytical-method-validation-toolkit",
+        "description": "Python toolkit for HPLC analytical method validation based on ICH Q2 guidelines, including linearity, accuracy, precision, robustness, specificity, stability, charts, Excel reports, and PDF reporting.",
         "language": "Python",
         "stargazers_count": 0,
         "forks_count": 0,
         "topics": [
-          "amazon-bedrock",
+          "analytical-chemistry",
           "cheminformatics",
-          "chemistry",
-          "claude"
+          "excel-automation",
+          "hplc"
         ]
       },
       {
@@ -8736,6 +8722,20 @@
           "cross-validation",
           "kaggle",
           "machine-learning"
+        ]
+      },
+      {
+        "full_name": "samfield1/claude-chemistry",
+        "html_url": "https://github.com/samfield1/claude-chemistry",
+        "description": "A chemistry harness for Claude, measured against Anthropic's own 2026 chemistry results: better NMR prediction on the same model, 8x faster and 9x cheaper NMR processing.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "amazon-bedrock",
+          "cheminformatics",
+          "chemistry",
+          "claude"
         ]
       }
     ],
@@ -8965,34 +8965,6 @@
         ]
       },
       {
-        "full_name": "zohebwaghu/molecule-id-from-mass-spectra",
-        "html_url": "https://github.com/zohebwaghu/molecule-id-from-mass-spectra",
-        "description": "Identifying small-molecule structures from tandem mass spectra (Enveda CASMI 2026 Kaggle): candidate retrieval over 3M+ structures, spectrum-to-fingerprint neural nets and LightGBM LambdaRank reranking. SJSU DATA 266 team project.",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "cheminformatics",
-          "kaggle",
-          "learning-to-rank",
-          "lightgbm"
-        ]
-      },
-      {
-        "full_name": "Moscenk/Carbene",
-        "html_url": "https://github.com/Moscenk/Carbene",
-        "description": "A local-first, offline-capable desktop chemistry workbench built with Rust (chem-core BE-matrix engine), React/TypeScript 2D editor & labs, and real-time 3D conformers.",
-        "language": "TypeScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "3dmol",
-          "agplv3",
-          "cheminformatics",
-          "chemistry"
-        ]
-      },
-      {
         "full_name": "SorceryLabsHQ/bioinformatics-studio",
         "html_url": "https://github.com/SorceryLabsHQ/bioinformatics-studio",
         "description": "The open-source computational biology harness for all your research workflows.",
@@ -9021,6 +8993,34 @@
         ]
       },
       {
+        "full_name": "zohebwaghu/molecule-id-from-mass-spectra",
+        "html_url": "https://github.com/zohebwaghu/molecule-id-from-mass-spectra",
+        "description": "Identifying small-molecule structures from tandem mass spectra (Enveda CASMI 2026 Kaggle): candidate retrieval over 3M+ structures, spectrum-to-fingerprint neural nets and LightGBM LambdaRank reranking. SJSU DATA 266 team project.",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "cheminformatics",
+          "kaggle",
+          "learning-to-rank",
+          "lightgbm"
+        ]
+      },
+      {
+        "full_name": "Moscenk/Carbene",
+        "html_url": "https://github.com/Moscenk/Carbene",
+        "description": "A local-first, offline-capable desktop chemistry workbench built with Rust (chem-core BE-matrix engine), React/TypeScript 2D editor & labs, and real-time 3D conformers.",
+        "language": "TypeScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "3dmol",
+          "agplv3",
+          "cheminformatics",
+          "chemistry"
+        ]
+      },
+      {
         "full_name": "czh2005/Cyc-GBE",
         "html_url": "https://github.com/czh2005/Cyc-GBE",
         "description": "Cyc-GBE: Group-Balanced Heterogeneous Ensembling for Cyclic Peptide PAMPA Permeability Prediction",
@@ -9032,6 +9032,20 @@
           "cheminformatics",
           "cyclic-peptides",
           "drug-discovery"
+        ]
+      },
+      {
+        "full_name": "jan-salomon/olomol",
+        "html_url": "https://github.com/jan-salomon/olomol",
+        "description": "Draw chemical structures, reactions and curved-arrow mechanisms in the browser. Made for chemistry teaching: free, nothing to install.",
+        "language": "JavaScript",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "chemical-structure",
+          "cheminformatics",
+          "chemistry",
+          "chemistry-education"
         ]
       },
       {
@@ -9060,20 +9074,6 @@
           "computational-chemistry",
           "density-functional-theory",
           "dft"
-        ]
-      },
-      {
-        "full_name": "jan-salomon/olomol",
-        "html_url": "https://github.com/jan-salomon/olomol",
-        "description": "Draw chemical structures, reactions and curved-arrow mechanisms in the browser. Made for chemistry teaching: free, nothing to install.",
-        "language": "JavaScript",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "chemical-structure",
-          "cheminformatics",
-          "chemistry",
-          "chemistry-education"
         ]
       },
       {
@@ -9181,7 +9181,7 @@
         "html_url": "https://github.com/Paivel/reactio-draw",
         "description": "Free open-source chemical structure editor: draw molecules and reactions, fill in reagent tables. Opens and saves ChemDraw files (CDX, CDXML) and works with Word. Runs in the browser and offline on Windows, Mac and Linux.",
         "language": "HTML",
-        "stargazers_count": 63,
+        "stargazers_count": 64,
         "forks_count": 8,
         "topics": [
           "cdx",
@@ -9321,7 +9321,7 @@
         "html_url": "https://github.com/syntheticgestalt/zao",
         "description": "A molecular foundation model that reads each molecule as a set of conformers. SMILES in, 2,048-dimensional embeddings out, with ready-made scikit-learn estimators.",
         "language": "Python",
-        "stargazers_count": 10,
+        "stargazers_count": 11,
         "forks_count": 0,
         "topics": [
           "cheminformatics",
@@ -9387,20 +9387,6 @@
         ]
       },
       {
-        "full_name": "mohamedtalaat-gif/CYPMode",
-        "html_url": "https://github.com/mohamedtalaat-gif/CYPMode",
-        "description": "Reproducible predictors for time-dependent CYP3A4 and CYP2D6 inhibition and CYP3A4-ligand structures (OpenADMET CYP Inhibition Blind Challenge): nested cross-validation without selection bias, pre-registered gates, a ledger of negative results and an audited rebuild.",
-        "language": "Python",
-        "stargazers_count": 6,
-        "forks_count": 1,
-        "topics": [
-          "admet",
-          "boltz-2",
-          "cheminformatics",
-          "computational-chemistry"
-        ]
-      },
-      {
         "full_name": "maghasemi/metMatchAudit",
         "html_url": "https://github.com/maghasemi/metMatchAudit",
         "description": "Audit cross-dataset metabolite matches with structural evidence: reports how rows grouped by tools like MetLinkR actually relate, with the rule behind each call.",
@@ -9412,6 +9398,20 @@
           "data-harmonization",
           "inchikey",
           "lipidomics"
+        ]
+      },
+      {
+        "full_name": "mohamedtalaat-gif/CYPMode",
+        "html_url": "https://github.com/mohamedtalaat-gif/CYPMode",
+        "description": "Reproducible predictors for time-dependent CYP3A4 and CYP2D6 inhibition and CYP3A4-ligand structures (OpenADMET CYP Inhibition Blind Challenge): nested cross-validation without selection bias, pre-registered gates, a ledger of negative results and an audited rebuild.",
+        "language": "Python",
+        "stargazers_count": 6,
+        "forks_count": 1,
+        "topics": [
+          "admet",
+          "boltz-2",
+          "cheminformatics",
+          "computational-chemistry"
         ]
       },
       {
@@ -9513,20 +9513,6 @@
         ]
       },
       {
-        "full_name": "hubehero/VinaStudio",
-        "html_url": "https://github.com/hubehero/VinaStudio",
-        "description": "Desktop workbench for AutoDock Vina: molecular preparation, binding-site setup, docking jobs and reproducible result review.",
-        "language": "Python",
-        "stargazers_count": 3,
-        "forks_count": 0,
-        "topics": [
-          "autodock-vina",
-          "cheminformatics",
-          "desktop-app",
-          "drug-discovery"
-        ]
-      },
-      {
         "full_name": "stellarissss/open-chem-lab",
         "html_url": "https://github.com/stellarissss/open-chem-lab",
         "description": "开源、可自托管的超自由仿真化学实验室 —— 对标并超越 NB实验室",
@@ -9538,6 +9524,20 @@
           "chemistry",
           "education",
           "k12-education"
+        ]
+      },
+      {
+        "full_name": "hubehero/VinaStudio",
+        "html_url": "https://github.com/hubehero/VinaStudio",
+        "description": "Desktop workbench for AutoDock Vina: molecular preparation, binding-site setup, docking jobs and reproducible result review.",
+        "language": "Python",
+        "stargazers_count": 3,
+        "forks_count": 0,
+        "topics": [
+          "autodock-vina",
+          "cheminformatics",
+          "desktop-app",
+          "drug-discovery"
         ]
       },
       {
@@ -9569,17 +9569,17 @@
         ]
       },
       {
-        "full_name": "jonswain/morg2smiles",
-        "html_url": "https://github.com/jonswain/morg2smiles",
-        "description": "Recovering SMILES strings from Morgan (ECFP) fingerprints with a conditional transformer decoder and an exact RDKit oracle",
+        "full_name": "MariosGvr/synspeq",
+        "html_url": "https://github.com/MariosGvr/synspeq",
+        "description": "SYNSPEQ: SYNthesizability through Standardized Planner Evaluation and Quantification",
         "language": "Python",
         "stargazers_count": 3,
-        "forks_count": 2,
+        "forks_count": 1,
         "topics": [
           "cheminformatics",
           "drug-discovery",
-          "ecfp",
-          "generative-model"
+          "generative-models",
+          "retrosynthesis"
         ]
       }
     ],
@@ -9603,7 +9603,7 @@
         "html_url": "https://github.com/qinheming/BIoClaw",
         "description": null,
         "language": "Python",
-        "stargazers_count": 125,
+        "stargazers_count": 130,
         "forks_count": 0,
         "topics": [
           "ai4science",
@@ -9715,7 +9715,7 @@
         "html_url": "https://github.com/Paivel/reactio-draw",
         "description": "Free open-source chemical structure editor: draw molecules and reactions, fill in reagent tables. Opens and saves ChemDraw files (CDX, CDXML) and works with Word. Runs in the browser and offline on Windows, Mac and Linux.",
         "language": "HTML",
-        "stargazers_count": 63,
+        "stargazers_count": 64,
         "forks_count": 8,
         "topics": [
           "cdx",
@@ -10049,20 +10049,6 @@
         ]
       },
       {
-        "full_name": "APZ007/gbm-cellular-crosstalk",
-        "html_url": "https://github.com/APZ007/gbm-cellular-crosstalk",
-        "description": "Cell-cell communication in glioblastoma from the GBmap single-cell atlas using LIANA+: recurrent tumour-microenvironment ligand-receptor interactions across 40 patients, with MES-like association and study-confounder checks.",
-        "language": null,
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "cell-cell-communication",
-          "colab-notebook",
-          "gbmap"
-        ]
-      },
-      {
         "full_name": "ursomics/ursoUMAP",
         "html_url": "https://github.com/ursomics/ursoUMAP",
         "description": "From a Scanpy .h5ad or Seurat .rds to QC'd, integrated and clustered single-cell data, with markers, publication figures and reports. Desktop app, web UI and CLI.",
@@ -10077,17 +10063,17 @@
         ]
       },
       {
-        "full_name": "APZ007/gbmap-tumour-gene-filter",
-        "html_url": "https://github.com/APZ007/gbmap-tumour-gene-filter",
-        "description": "Single-cell (GBmap) filter for glioblastoma invasion pathways: tests which Ivy GAP invasive-vs-core signals come from tumour cells rather than normal brain. Python, Colab.",
-        "language": "Jupyter Notebook",
+        "full_name": "APZ007/gbm-cellular-crosstalk",
+        "html_url": "https://github.com/APZ007/gbm-cellular-crosstalk",
+        "description": "Cell-cell communication in glioblastoma from the GBmap single-cell atlas using LIANA+: recurrent tumour-microenvironment ligand-receptor interactions across 40 patients, with MES-like association and study-confounder checks.",
+        "language": null,
         "stargazers_count": 1,
         "forks_count": 0,
         "topics": [
           "bioinformatics",
-          "cancer-genomics",
-          "cancer-research",
-          "gb"
+          "cell-cell-communication",
+          "colab-notebook",
+          "gbmap"
         ]
       },
       {
@@ -10102,6 +10088,20 @@
           "anndata",
           "bioimage-analysis",
           "cell-segmentation"
+        ]
+      },
+      {
+        "full_name": "APZ007/gbmap-tumour-gene-filter",
+        "html_url": "https://github.com/APZ007/gbmap-tumour-gene-filter",
+        "description": "Single-cell (GBmap) filter for glioblastoma invasion pathways: tests which Ivy GAP invasive-vs-core signals come from tumour cells rather than normal brain. Python, Colab.",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "cancer-genomics",
+          "cancer-research",
+          "gb"
         ]
       },
       {
@@ -10231,6 +10231,20 @@
         ]
       },
       {
+        "full_name": "founden-bot/cybergenic",
+        "html_url": "https://github.com/founden-bot/cybergenic",
+        "description": "Apache-2.0 Python library & CLI for Cybergenic 3-Axis Translational Fidelity (17,916 genes), Single-Cell DTP/MRD Plasticity, and Preclinical Model QC (streams AWS Open Data S3 & cybergenic.im REST API)",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "aws-open-data",
+          "bioinformatics",
+          "cancer-genomics",
+          "crispr"
+        ]
+      },
+      {
         "full_name": "zhoutianrui-tongji/AI4Bio-Summer-2026",
         "html_url": "https://github.com/zhoutianrui-tongji/AI4Bio-Summer-2026",
         "description": "AI4Bio 2026 暑期培训 | 四周学习记录、作业与跨细胞类型基因组预测挑战赛",
@@ -10256,6 +10270,20 @@
           "cell-cell-communication",
           "ligand-receptor",
           "r-package"
+        ]
+      },
+      {
+        "full_name": "patrickiben/cellgemma-matching-bounds",
+        "html_url": "https://github.com/patrickiben/cellgemma-matching-bounds",
+        "description": "Sharp linear-assignment bounds for auditing donor-representation matching in T-cell forecasting (CellGemma E4B case study): standalone preprint, <1 s stdlib verification kit, full reconstruction, and 46-passage interactive companion suite.",
+        "language": "R",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "assignment-problem",
+          "bioinformatics",
+          "cellgemma",
+          "combinatorial-optimization"
         ]
       },
       {
@@ -10287,20 +10315,6 @@
         ]
       },
       {
-        "full_name": "patrickiben/cellgemma-matching-bounds",
-        "html_url": "https://github.com/patrickiben/cellgemma-matching-bounds",
-        "description": "Sharp linear-assignment bounds for auditing donor-representation matching in T-cell forecasting (CellGemma E4B case study): standalone preprint, <1 s stdlib verification kit, full reconstruction, and 46-passage interactive companion suite.",
-        "language": "R",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "assignment-problem",
-          "bioinformatics",
-          "cellgemma",
-          "combinatorial-optimization"
-        ]
-      },
-      {
         "full_name": "paperbenni-bot/cellgemma-galaxy",
         "html_url": "https://github.com/paperbenni-bot/cellgemma-galaxy",
         "description": "Galaxy tool wrappers and workflows for CellGemma: AnnData input, inference, ExpressionDecoder output",
@@ -10312,6 +10326,62 @@
           "bioinformatics",
           "cellgemma",
           "galaxy"
+        ]
+      },
+      {
+        "full_name": "pankajrajdeo/TissueTie",
+        "html_url": "https://github.com/pankajrajdeo/TissueTie",
+        "description": "Self-verifying registration of histology images and spatial transcriptomics data with automated error estimation and alignment quality control.",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "computational-pathology",
+          "digital-pathology",
+          "histology"
+        ]
+      },
+      {
+        "full_name": "ali-emir/crc-liver-metastasis-scrnaseq",
+        "html_url": "https://github.com/ali-emir/crc-liver-metastasis-scrnaseq",
+        "description": "Single-cell RNA-seq analysis of colorectal cancer and liver metastasis (GEO: GSE315534) in R",
+        "language": "R",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "cellchat",
+          "colorectal-cancer",
+          "r"
+        ]
+      },
+      {
+        "full_name": "JiahuaQu/Parse_Biosciences_split-pipe_Nextflow_workflow-public",
+        "html_url": "https://github.com/JiahuaQu/Parse_Biosciences_split-pipe_Nextflow_workflow-public",
+        "description": "An independently developed Nextflow DSL2 workflow integrating official Parse Biosciences split-pipe software with HPC deployment optimization, automated FASTQ integration, global QC barriers, parallel processing, failure tracking, and resumable execution. Validated with LSF.",
+        "language": "Nextflow",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "computational-biology",
+          "genomics",
+          "hpc"
+        ]
+      },
+      {
+        "full_name": "TheoremaAI/theorema-cell-1",
+        "html_url": "https://github.com/TheoremaAI/theorema-cell-1",
+        "description": "Single-cell genetic perturbation response predictor across cellular contexts, unseen genes, and gene combinations (Theorema-Cell-1)",
+        "language": null,
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "computational-biology",
+          "crispr",
+          "genomics"
         ]
       },
       {
@@ -10354,76 +10424,6 @@
           "interactive-explainer",
           "neurips-2026",
           "perturbation-prediction"
-        ]
-      },
-      {
-        "full_name": "Mark6278/human-tumor-microenvironment-atlas",
-        "html_url": "https://github.com/Mark6278/human-tumor-microenvironment-atlas",
-        "description": "A multi single cell and spatial handler, which process biological data then show genes expression.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bash",
-          "linux",
-          "machine-learning",
-          "python"
-        ]
-      },
-      {
-        "full_name": "JiahuaQu/Parse_Biosciences_split-pipe_Nextflow_workflow-public",
-        "html_url": "https://github.com/JiahuaQu/Parse_Biosciences_split-pipe_Nextflow_workflow-public",
-        "description": "An independently developed Nextflow DSL2 workflow integrating official Parse Biosciences split-pipe software with HPC deployment optimization, automated FASTQ integration, global QC barriers, parallel processing, failure tracking, and resumable execution. Validated with LSF.",
-        "language": "Nextflow",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "computational-biology",
-          "genomics",
-          "hpc"
-        ]
-      },
-      {
-        "full_name": "pankajrajdeo/TissueTie",
-        "html_url": "https://github.com/pankajrajdeo/TissueTie",
-        "description": "Self-verifying registration of histology images and spatial transcriptomics data with automated error estimation and alignment quality control.",
-        "language": "Python",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "computational-pathology",
-          "digital-pathology",
-          "histology"
-        ]
-      },
-      {
-        "full_name": "ali-emir/crc-liver-metastasis-scrnaseq",
-        "html_url": "https://github.com/ali-emir/crc-liver-metastasis-scrnaseq",
-        "description": "Single-cell RNA-seq analysis of colorectal cancer and liver metastasis (GEO: GSE315534) in R",
-        "language": "R",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "cellchat",
-          "colorectal-cancer",
-          "r"
-        ]
-      },
-      {
-        "full_name": "TheoremaAI/theorema-cell-1",
-        "html_url": "https://github.com/TheoremaAI/theorema-cell-1",
-        "description": "Single-cell genetic perturbation response predictor across cellular contexts, unseen genes, and gene combinations (Theorema-Cell-1)",
-        "language": null,
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "computational-biology",
-          "crispr",
-          "genomics"
         ]
       }
     ],
@@ -10583,20 +10583,6 @@
         ]
       },
       {
-        "full_name": "raphaelhauser/cellgemma-brain",
-        "html_url": "https://github.com/raphaelhauser/cellgemma-brain",
-        "description": "Pre-registered test of fine-tuning google/cellgemma-e4b on human brain Perturb-seq. Result: no gene-specific predictive skill.",
-        "language": "Python",
-        "stargazers_count": 4,
-        "forks_count": 0,
-        "topics": [
-          "crispr-screens",
-          "foundation-models",
-          "lora",
-          "negative-results"
-        ]
-      },
-      {
         "full_name": "vxxqv/counts-matrix-receipt",
         "html_url": "https://github.com/vxxqv/counts-matrix-receipt",
         "description": "Verify exact sparse Matrix Market counts and literal axis IDs across reordered and transposed exports.",
@@ -10622,6 +10608,20 @@
           "cite-seq",
           "gene-regulatory-networks",
           "multi-omics"
+        ]
+      },
+      {
+        "full_name": "raphaelhauser/cellgemma-brain",
+        "html_url": "https://github.com/raphaelhauser/cellgemma-brain",
+        "description": "Pre-registered test of fine-tuning google/cellgemma-e4b on human brain Perturb-seq. Result: no gene-specific predictive skill.",
+        "language": "Python",
+        "stargazers_count": 4,
+        "forks_count": 0,
+        "topics": [
+          "crispr-screens",
+          "foundation-models",
+          "lora",
+          "negative-results"
         ]
       },
       {
@@ -10751,20 +10751,6 @@
         ]
       },
       {
-        "full_name": "ZhaojieC/cellgemma-bench",
-        "html_url": "https://github.com/ZhaojieC/cellgemma-bench",
-        "description": "Every answer behind \"Auditing CellGemma\", a reader for CellGemma's sampled gene lists, and a benchmark that scores any perturbation model against measured directions and the data-set average.",
-        "language": "Python",
-        "stargazers_count": 1,
-        "forks_count": 1,
-        "topics": [
-          "benchmark",
-          "bioinformatics",
-          "cellgemma",
-          "gene-expression"
-        ]
-      },
-      {
         "full_name": "Cyto-System/Cyto.Perturbation",
         "html_url": "https://github.com/Cyto-System/Cyto.Perturbation",
         "description": "Cyto.Perturbation (RELAY): Lightweight knowledge-kernel response contrast transfer for single-cell perturbation prediction — Beijing Zhongguancun Academy & BGI Research",
@@ -10776,6 +10762,20 @@
           "bioinformatics",
           "cyto",
           "perturb-seq"
+        ]
+      },
+      {
+        "full_name": "ZhaojieC/cellgemma-bench",
+        "html_url": "https://github.com/ZhaojieC/cellgemma-bench",
+        "description": "Every answer behind \"Auditing CellGemma\", a reader for CellGemma's sampled gene lists, and a benchmark that scores any perturbation model against measured directions and the data-set average.",
+        "language": "Python",
+        "stargazers_count": 1,
+        "forks_count": 1,
+        "topics": [
+          "benchmark",
+          "bioinformatics",
+          "cellgemma",
+          "gene-expression"
         ]
       },
       {
@@ -10807,34 +10807,6 @@
         ]
       },
       {
-        "full_name": "Cyto-System/Cyto.CoScientist",
-        "html_url": "https://github.com/Cyto-System/Cyto.CoScientist",
-        "description": "Cyto.CoScientist: Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research - Beijing Zhongguancun Academy & BGI Research",
-        "language": null,
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "agentic-ai",
-          "bioinformatics",
-          "cyto-system",
-          "multi-omics"
-        ]
-      },
-      {
-        "full_name": "APZ007/gbm-cellular-crosstalk",
-        "html_url": "https://github.com/APZ007/gbm-cellular-crosstalk",
-        "description": "Cell-cell communication in glioblastoma from the GBmap single-cell atlas using LIANA+: recurrent tumour-microenvironment ligand-receptor interactions across 40 patients, with MES-like association and study-confounder checks.",
-        "language": null,
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "topics": [
-          "bioinformatics",
-          "cell-cell-communication",
-          "colab-notebook",
-          "gbmap"
-        ]
-      },
-      {
         "full_name": "jszjdyt/dsh-bioinformatics-plugins",
         "html_url": "https://github.com/jszjdyt/dsh-bioinformatics-plugins",
         "description": "DSH 生物信息学插件全流程 · 9 个 DeepSeek Harness 插件：单细胞、空间转录组、GEO/bulk、代谢组、虚拟细胞、虚拟肿瘤、绘图统计、文献阅读，从拿数据到出图写成一条流水线",
@@ -10846,6 +10818,34 @@
           "collection",
           "deepseek-harness",
           "dsh-plugin"
+        ]
+      },
+      {
+        "full_name": "ursomics/ursoUMAP",
+        "html_url": "https://github.com/ursomics/ursoUMAP",
+        "description": "From a Scanpy .h5ad or Seurat .rds to QC'd, integrated and clustered single-cell data, with markers, publication figures and reports. Desktop app, web UI and CLI.",
+        "language": "Python",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "bioinformatics",
+          "clustering",
+          "scanpy",
+          "scrna-seq"
+        ]
+      },
+      {
+        "full_name": "Cyto-System/Cyto.CoScientist",
+        "html_url": "https://github.com/Cyto-System/Cyto.CoScientist",
+        "description": "Cyto.CoScientist: Within-Task Recursive Self-Improvement for Long-Horizon Autonomous Biological Research - Beijing Zhongguancun Academy & BGI Research",
+        "language": null,
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "topics": [
+          "agentic-ai",
+          "bioinformatics",
+          "cyto-system",
+          "multi-omics"
         ]
       }
     ],
@@ -11102,20 +11102,6 @@
         ]
       },
       {
-        "full_name": "MMatinGerami/zero-shot-perturbation",
-        "html_url": "https://github.com/MMatinGerami/zero-shot-perturbation",
-        "description": "Zero-shot CRISPRi perturbation response prediction in unseen cell lines, with evaluated uncertainty. Virtual Cell Challenge 2026 entry",
-        "language": "Python",
-        "stargazers_count": 5,
-        "forks_count": 0,
-        "topics": [
-          "anndata",
-          "benchmark",
-          "bioinformatics",
-          "cell-eval"
-        ]
-      },
-      {
         "full_name": "PRIMOmics/primo-eval",
         "html_url": "https://github.com/PRIMOmics/primo-eval",
         "description": "Evaluation harness, task specs and baselines for the PRIMO benchmark",
@@ -11141,6 +11127,20 @@
           "colorectal-cancer",
           "deconvolution",
           "gene-expression"
+        ]
+      },
+      {
+        "full_name": "MMatinGerami/zero-shot-perturbation",
+        "html_url": "https://github.com/MMatinGerami/zero-shot-perturbation",
+        "description": "Zero-shot CRISPRi perturbation response prediction in unseen cell lines, with evaluated uncertainty. Virtual Cell Challenge 2026 entry",
+        "language": "Python",
+        "stargazers_count": 5,
+        "forks_count": 0,
+        "topics": [
+          "anndata",
+          "benchmark",
+          "bioinformatics",
+          "cell-eval"
         ]
       },
       {
@@ -11214,34 +11214,6 @@
         ]
       },
       {
-        "full_name": "ma-compbio-lab/EMBER",
-        "html_url": "https://github.com/ma-compbio-lab/EMBER",
-        "description": "A gene-centric foundation model for contextualized gene representations and cellular perturbation prediction.",
-        "language": "Python",
-        "stargazers_count": 4,
-        "forks_count": 0,
-        "topics": [
-          "computational-biology",
-          "foundation-models",
-          "gene-embeddings",
-          "perturbation-prediction"
-        ]
-      },
-      {
-        "full_name": "raphaelhauser/cellgemma-brain",
-        "html_url": "https://github.com/raphaelhauser/cellgemma-brain",
-        "description": "Pre-registered test of fine-tuning google/cellgemma-e4b on human brain Perturb-seq. Result: no gene-specific predictive skill.",
-        "language": "Python",
-        "stargazers_count": 4,
-        "forks_count": 0,
-        "topics": [
-          "crispr-screens",
-          "foundation-models",
-          "lora",
-          "negative-results"
-        ]
-      },
-      {
         "full_name": "vxxqv/counts-matrix-receipt",
         "html_url": "https://github.com/vxxqv/counts-matrix-receipt",
         "description": "Verify exact sparse Matrix Market counts and literal axis IDs across reordered and transposed exports.",
@@ -11268,6 +11240,34 @@
           "gene-regulatory-networks",
           "multi-omics"
         ]
+      },
+      {
+        "full_name": "ma-compbio-lab/EMBER",
+        "html_url": "https://github.com/ma-compbio-lab/EMBER",
+        "description": "A gene-centric foundation model for contextualized gene representations and cellular perturbation prediction.",
+        "language": "Python",
+        "stargazers_count": 4,
+        "forks_count": 0,
+        "topics": [
+          "computational-biology",
+          "foundation-models",
+          "gene-embeddings",
+          "perturbation-prediction"
+        ]
+      },
+      {
+        "full_name": "raphaelhauser/cellgemma-brain",
+        "html_url": "https://github.com/raphaelhauser/cellgemma-brain",
+        "description": "Pre-registered test of fine-tuning google/cellgemma-e4b on human brain Perturb-seq. Result: no gene-specific predictive skill.",
+        "language": "Python",
+        "stargazers_count": 4,
+        "forks_count": 0,
+        "topics": [
+          "crispr-screens",
+          "foundation-models",
+          "lora",
+          "negative-results"
+        ]
       }
     ],
     "single-cell|365": [
@@ -11276,7 +11276,7 @@
         "html_url": "https://github.com/aipoch/medical-research-skills",
         "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
         "language": "Python",
-        "stargazers_count": 2156,
+        "stargazers_count": 2158,
         "forks_count": 217,
         "topics": [
           "ai",
