@@ -217,9 +217,13 @@ test('GitHub Actions validates profile uploads and regenerates the public regist
   assert.match(source, /git push/);
 });
 
-test('all three 2026 winter interns have public profiles and mentee shortcuts', () => {
-  const people = JSON.parse(fs.readFileSync(path.join(root, 'people.json'), 'utf8'));
+test('all three 2026 winter interns retain permanent profiles and appropriate shortcuts', () => {
+  const people = readJSON('people.json');
   const cohort = buildPeopleViews(people, 2026).cohorts[2026];
+  const activeMentees = people.filter(p => p.type === 'mentee' && p.active !== false);
+  const currentYear = Math.max(...activeMentees.map(p => p.year));
+  const currentProfiles = new Set(activeMentees
+    .filter(p => p.year === currentYear && p.profile).map(p => p.profile));
   const expected = {
     'akshaya-marri': 'Akshaya Marri',
     'esi-twi-tawiah': 'Esi Twi Tawiah',
@@ -236,7 +240,12 @@ test('all three 2026 winter interns have public profiles and mentee shortcuts', 
     const html = fs.readFileSync(path.join(root, profile), 'utf8');
     assert.match(html, /2026 Winter Intern/);
     assert.doesNotMatch(html, /mailto:|drive\.google\.com|ds4cabs-email/);
-    const redirect = fs.readFileSync(path.join(root, 'mentee', `${slug}.html`), 'utf8');
-    assert.ok(redirect.includes(`url=../${profile}"`), `${name} shortcut points to the wrong profile`);
+    const redirectPath = path.join(root, 'mentee', `${slug}.html`);
+    if (currentProfiles.has(profile)) {
+      const redirect = fs.readFileSync(redirectPath, 'utf8');
+      assert.ok(redirect.includes(`url=../${profile}"`), `${name} shortcut points to the wrong profile`);
+    } else {
+      assert.ok(!fs.existsSync(redirectPath), `${name} has a stale historical shortcut`);
+    }
   }
 });
